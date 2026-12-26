@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Local Job Autofill</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <header><h1>Job Autofill</h1><span id="status-pill" class="pill">Locked</span></header>
+  <p class="subtitle">Private, local Workday assistant</p>
+  <section id="locked">
+    <h2>Unlock profile</h2>
+    <label for="profile-file">Select encrypted profile or JSON template</label>
+    <input id="profile-file" type="file" accept=".json,application/json">
+    <label for="password">Passphrase (at least 12 characters for encryption)</label>
+    <input id="password" type="password" autocomplete="off" placeholder="Enter passphrase">
+    <button id="unlock" class="primary">Unlock / import for this session</button>
+    <button id="encrypt" class="secondary">Encrypt JSON and save a copy</button>
+    <p class="help">Files are read on this device. No data is synced. Encrypted files cannot be recovered without the passphrase.</p>
+  </section>
+  <section id="unlocked" hidden>
+    <div id="profile-summary" class="summary"></div>
+    <details>
+      <summary>Tailor experience descriptions</summary>
+      <div id="overrides"></div>
+      <button id="save-overrides" class="secondary">Apply changes for this session</button>
+      <button id="reset-overrides" class="secondary">Restore default descriptions</button>
+    </details>
+    <label for="mode">Existing entries</label>
+    <select id="mode">
+      <option value="blank">Fill empty fields (recommended)</option>
+      <option value="overwrite">Replace supported experience/education fields</option>
+    </select>
+    <button id="fill" class="primary">Autofill current page</button>
+    <button id="clear" class="secondary">Lock &amp; clear profile</button>
+    <p class="help">Only trusted Workday application URLs. No Next, Submit, or file upload actions. Review your form before proceeding.</p>
+  </section>
+  <section>
+    <button id="diagnose" class="secondary">Inspect page layout (read-only)</button>
+    <p class="help">If autofill misses a form, inspect its layout without changing any fields. The report contains structural identifiers, not your answers or profile.</p>
+    <div id="diagnostic" hidden><label for="diagnostic-text">Layout diagnostic — copy this text for troubleshooting</label><textarea id="diagnostic-text" readonly rows="9"></textarea></div>
+  </section>
+  <section aria-live="polite" id="status" class="message" hidden></section>
+  <footer>v0.4 · Local prototype · No network calls</footer>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

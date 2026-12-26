@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "personal": {
+    "first_name": "Riley",
+    "last_name": "Sample",
+    "email": "riley.sample@example.test",
+    "phone": "",
+    "address": "",
+    "city": "Austin",
+    "state": "TX",
+    "postal_code": "",
+    "country": "United States",
+    "linkedin_url": "https://www.linkedin.com/in/fictional-demo-riley-placeholder-do-not-contact",
+    "website_url": "https://riley-sample.example.test"
+  },
+  "experience": [
+    {
+      "company": "Adobe",
+      "title": "Senior Product Specialist (Fictional)",
+      "location": "San Jose, CA",
+      "start_date": "2023-09",
+      "end_date": "2025-06",
+      "current": false,
+      "description": "Invented demo role: explored hypothetical creator workflows, prioritized example usability improvements, and documented sample launch plans."
+    },
+    {
+      "company": "Microsoft",
+      "title": "Associate Product Manager (Fictional)",
+      "location": "Redmond, WA",
+      "start_date": "2020-07",
+      "end_date": "2023-08",
+      "current": false,
+      "description": "Invented demo role: collected fictional customer interviews, analyzed example adoption data, and prototyped a hypothetical collaboration feature."
+    }
+  ],
+  "education": [
+    {
+      "school": "University of Texas at Austin",
+      "degree": "Master of Business Administration",
+      "field": "Business Administration",
+      "location": "Austin, TX",
+      "start_date": "2025-08",
+      "end_date": "2027-05",
+      "gpa": ""
+    },
+    {
+      "school": "University of Michigan",
+      "degree": "Bachelor of Arts",
+      "field": "Economics",
+      "location": "Ann Arbor, MI",
+      "start_date": "2016-09",
+      "end_date": "2020-05",
+      "gpa": ""
+    }
+  ],
+  "screening": [{"scope":"*","question":"Are you authorized to work in the United States?","answer":"Yes","choice_only":true}]
+}

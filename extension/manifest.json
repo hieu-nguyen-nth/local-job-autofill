@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Local Job Autofill",
+  "version": "0.4.0",
+  "description": "Fill supported Workday application fields using a locally unlocked profile. Never submits.",
+  "minimum_chrome_version": "102",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Local Job Autofill"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; connect-src 'none'; base-uri 'none'"
+  }
+}

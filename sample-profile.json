@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "personal": {
+    "first_name": "Alex",
+    "last_name": "Demo",
+    "email": "alex.demo@example.test",
+    "phone": "",
+    "address": "",
+    "city": "Seattle",
+    "state": "WA",
+    "postal_code": "",
+    "country": "United States",
+    "linkedin_url": "https://www.linkedin.com/in/fictional-demo-alex-placeholder-do-not-contact",
+    "website_url": "https://alex-demo.example.test"
+  },
+  "experience": [
+    {
+      "company": "NVIDIA",
+      "title": "Product Manager (Fictional)",
+      "location": "Santa Clara, CA",
+      "start_date": "2024-07",
+      "end_date": "",
+      "current": true,
+      "description": "Invented demo role: defined requirements for a hypothetical developer dashboard and coordinated an illustrative cross-functional roadmap. This is not a real employment history."
+    },
+    {
+      "company": "Microsoft",
+      "title": "Product Analyst (Fictional)",
+      "location": "Redmond, WA",
+      "start_date": "2021-08",
+      "end_date": "2024-06",
+      "current": false,
+      "description": "Invented demo role: evaluated sample onboarding flows, created fictional product reports, and proposed improvements for a hypothetical software tool."
+    }
+  ],
+  "education": [
+    {
+      "school": "University of Washington",
+      "degree": "Master of Business Administration",
+      "field": "Business Administration",
+      "location": "Seattle, WA",
+      "start_date": "2025-09",
+      "end_date": "2027-06",
+      "gpa": ""
+    },
+    {
+      "school": "Arizona State University",
+      "degree": "Bachelor of Science",
+      "field": "Information Systems",
+      "location": "Tempe, AZ",
+      "start_date": "2017-08",
+      "end_date": "2021-05",
+      "gpa": ""
+    }
+  ],
+  "screening": [{"scope":"*","question":"Will you require sponsorship?","answer":"No","choice_only":true}]
+}
