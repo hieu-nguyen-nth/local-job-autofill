@@ -1,0 +1,54 @@
+# Privacy first: reject candidate/profile JSON by default. Only these reviewed
+# project files and fictional fixtures may be tracked.
+*.json
+*.jsonl
+!/package.json
+!/extension/manifest.json
+!/sample-profile.json
+!/profile-template.json
+!/examples/candidate-profile-draft.json
+
+# Private profiles, credentials, diagnostics, and application artifacts
+*.encrypted.json
+private-profile*
+candidate-profile*
+!/examples/candidate-profile-draft.json
+personal-profiles/
+profiles-private/
+private/
+diagnostics/
+diagnostic*
+screenshots/
+resumes/
+applications/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.har
+*.log
+*.csv
+*.tsv
+*.pdf
+*.doc
+*.docx
+*.zip
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.heic
+*.heif
+*.svg
+!/docs/profile-walkthrough.svg
+!/docs/autofill-walkthrough.svg
+
+# Local dependencies and OS/editor metadata
+node_modules/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
